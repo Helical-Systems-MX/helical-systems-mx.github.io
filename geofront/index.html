@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#08090c"><meta name="color-scheme" content="dark">
+<meta name="description" content="GEOFRONT / OPERATION 001 — True Anomaly, logic-b0mb.hc. Full audio HTML5, Central Dogma Records.">
+<title>GEOFRONT / 001 — True Anomaly · logic-b0mb.hc</title>
+<style>
+:root{--bg:#07090c;--panel:#101216;--panel2:#191a1f;--line:#4a4248;--white:#f5f5f8;--dim:#b1b2bd;--muted:#868894;--acid:#47ff65;--mag:#ff1dc3;--gold:#fbc45a;--gold2:#ffdf91;font-family:'Segoe UI',Tahoma,Arial,sans-serif;scroll-behavior:smooth}
+*{box-sizing:border-box}html{background:var(--bg)}body{margin:0;color:var(--white);background:#050607;overflow-x:hidden}a{color:inherit;text-decoration:none}button,input{font:inherit}button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--acid);outline-offset:4px}
+::selection{background:var(--mag);color:white}
+.scanlines{pointer-events:none;position:fixed;inset:0;z-index:15;opacity:.12;background:repeating-linear-gradient(to bottom,transparent 0,transparent 3px,#000 4px)}
+.page{max-width:1510px;margin:auto;overflow:hidden;border-left:1px solid #201c25;border-right:1px solid #201c25;background:linear-gradient(150deg,#0b0b10,#050608 45%,#100912)}
+.header{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:79px;padding:9px 3.8%;position:relative;z-index:3;border-bottom:1px solid rgba(255,197,87,.65);background:rgba(7,9,11,.94)}
+.header:after{content:'';position:absolute;bottom:-2px;left:4%;height:2px;width:24%;background:linear-gradient(90deg,var(--gold),var(--mag),transparent)}
+.brand{display:flex;align-items:center;gap:13px;font-weight:900;font-size:clamp(21px,2.6vw,32px);letter-spacing:.055em}.brand img{width:54px;height:54px;object-fit:contain}.brand small{display:block;font-weight:600;font-size:9px;letter-spacing:.21em;color:#c5c2c5}.brand-name{line-height:1.05}
+.header-info{display:flex;align-items:center;gap:23px;font-family:Consolas,'Courier New',monospace;font-size:11px;letter-spacing:.12em;color:var(--gold)}.header-info span:first-child{color:var(--muted)}
+.hero{isolation:isolate;position:relative;display:grid;grid-template-columns:minmax(250px,44%) 1fr;gap:18px;min-height:540px;align-items:center;padding:35px 4.4% 54px 4.1%;overflow:hidden;background:radial-gradient(circle at 17% 48%,rgba(216,1,148,.39),transparent 36%),radial-gradient(circle at 84% 26%,rgba(42,216,79,.17),transparent 48%),linear-gradient(115deg,#160b13,#0b1011 59%,#0c080f)}
+.hero:before{content:'';z-index:-2;position:absolute;inset:-5% -2%;background-image:linear-gradient(90deg,#110514 0%,rgba(5,7,9,.52) 48%,rgba(5,7,9,.9) 95%),var(--gf-cover,none);background-size:cover,47% auto;background-repeat:no-repeat;background-position:center,right 8% center;opacity:.7;filter:contrast(1.28) saturate(1.25)}
+.hero:after{content:'';z-index:-1;position:absolute;inset:0;opacity:.32;background:repeating-linear-gradient(90deg,transparent 0 112px,rgba(228,56,187,.33) 114px,transparent 116px),linear-gradient(0deg,rgba(0,0,0,.55),transparent 36%);mix-blend-mode:screen}
+.art-area{position:relative;z-index:1;display:flex;align-items:center;justify-content:center;min-height:430px}
+.art-ring{width:min(100%,410px);aspect-ratio:1;position:relative;border-radius:50%;display:grid;place-items:center;padding:13px;box-shadow:0 0 0 1px rgba(250,168,64,.7),0 0 0 7px rgba(255,25,184,.09),0 0 68px rgba(227,0,152,.34);background:conic-gradient(from 7deg,var(--mag),transparent 23%,var(--acid) 30%,transparent 44%,var(--gold) 56%,transparent 74%,var(--acid) 79%,transparent 91%,var(--mag))}
+.art-ring:before,.art-ring:after{content:'';position:absolute;inset:-13px;border:1px dashed #fd6bb0;border-radius:50%;opacity:.6}.art-ring:after{inset:-28px;border-color:var(--acid);border-style:dotted;opacity:.32}
+.cover{position:relative;width:100%;height:100%;aspect-ratio:1;object-fit:cover;border-radius:50%;border:3px solid #050607;background:#000}
+.orbit-label{position:absolute;bottom:-37px;font:700 10px Consolas,monospace;letter-spacing:.2em;background:#121014;border:1px solid #985a80;color:#f4d3e8;padding:8px 12px}
+.hero-copy{z-index:2;position:relative;padding:5px 0 12px}.overline{color:#f4f1f1;letter-spacing:.22em;font:600 clamp(10px,1.1vw,13px) Consolas,monospace}.hero h1{font-size:clamp(46px,6vw,94px);font-weight:900;letter-spacing:-.055em;margin:17px 0 6px;line-height:.97;text-shadow:0 4px 30px #000}.artist{font-size:clamp(22px,2.6vw,38px);font-weight:850;letter-spacing:.22em;margin:16px 0}.artist:before{content:'///';color:var(--gold);letter-spacing:0;margin-right:18px}.subline{font-size:clamp(14px,1.4vw,19px);color:#dbdbe2;letter-spacing:.04em;margin:0 0 18px}.ribbon{display:inline-block;transform:skewX(-13deg);background:#34ef67;color:#090e09;font:900 15px Consolas,monospace;letter-spacing:.075em;padding:8px 23px;margin-bottom:24px;box-shadow:0 8px 23px #01220870}
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:13px}.cta{display:inline-flex;justify-content:center;align-items:center;text-align:center;gap:10px;min-height:53px;border:1px solid #aaa;clip-path:polygon(12px 0,calc(100% - 10px) 0,100% 11px,100% calc(100% - 12px),calc(100% - 11px) 100%,0 100%,0 12px);padding:12px 23px;font-size:13px;font-weight:900;letter-spacing:.05em;transition:filter .2s,transform .2s}.cta:hover{filter:brightness(1.16);transform:translateY(-1px)}.cta.main{color:#17140f;border:0;background:linear-gradient(120deg,#ffeab2,#f8b944 50%,#a96813);box-shadow:0 0 34px #e7a64480}.cta.secondary{background:#0c0d0f;color:#f9f7f8;border:1px solid #8a838b}
+.hero-facility{pointer-events:none;position:absolute;right:0;bottom:0;width:31%;height:38%;opacity:.27;background:linear-gradient(0deg,#0009,transparent),repeating-linear-gradient(90deg,#15191b 0 17px,#24292c 19px 24px,#0a0c0e 26px 45px);clip-path:polygon(0 100%,0 62%,24% 62%,24% 42%,38% 42%,38% 16%,56% 16%,56% 41%,74% 41%,74% 5%,100% 5%,100% 100%)}
+.content{padding:0 3.5% 35px;background:linear-gradient(180deg,#090b0c,#0b080c 100%)}
+.promo-panel{position:relative;z-index:2;margin-top:-20px;background:linear-gradient(110deg,#0c0d0f,#17181a 55%,#0a0b0c);border:1px solid #ae8263;box-shadow:0 0 0 3px #0b0b0b,0 14px 60px #0008,0 0 32px #fb19b62b}
+.promo-panel:after{content:'';pointer-events:none;position:absolute;left:-1px;bottom:-1px;width:100%;height:3px;background:linear-gradient(90deg,var(--gold),var(--mag),var(--acid));opacity:.72}
+.section-title{padding:21px 25px 17px;display:flex;align-items:center;justify-content:space-between;gap:18px;border-bottom:1px solid #3c3b3c;font-weight:900;font-size:clamp(18px,2vw,27px);letter-spacing:.23em}.section-title span{color:var(--gold)}.section-title small{font-family:Consolas,monospace;font-size:10px;letter-spacing:.12em;color:#9aa19c;font-weight:500}
+.player-body{display:grid;grid-template-columns:178px 1fr;min-height:248px}.player-controls{padding:24px;border-right:1px solid #3d3a3e;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:16px;background:radial-gradient(circle at center,#362315,transparent 60%)}
+.control-cluster{display:flex;align-items:center;gap:9px}.round-btn{border:1px solid #716146;color:#fff;background:transparent;width:38px;height:38px;border-radius:50%;font-size:18px;display:grid;place-items:center}.big-play{width:75px;height:75px;display:grid;place-items:center;border-radius:50%;border:2px solid var(--gold);background:radial-gradient(circle,#4c310d,#100f0d 72%);color:var(--gold2);font-size:29px;box-shadow:0 0 0 6px #8b531928,0 0 28px #ffae3663}.big-play:hover{background:#493115}.volume{display:flex;align-items:center;gap:10px;font-size:10px;letter-spacing:.1em;color:#bcaf9b}.volume input{width:86px;accent-color:var(--gold)}
+.track-area{padding:12px 20px 12px}.track-row{display:grid;grid-template-columns:40px minmax(150px,1fr) 102px;align-items:center;gap:15px;padding:14px 10px;border-bottom:1px solid #3d3c3c}.track-row.active{background:linear-gradient(90deg,rgba(255,202,89,.11),transparent 85%)}.track-btn{border:1px solid #727174;background:#17191d;color:#faf7f3;border-radius:50%;width:39px;height:39px;font-size:18px;display:grid;place-items:center}.track-row.active .track-btn{color:#18120a;background:var(--gold);border-color:var(--gold)}
+.track-title{font-size:16px;letter-spacing:.02em;margin-bottom:6px;font-weight:700}.track-notes{font:12px Consolas,monospace;color:#a2a3ab}.bpm{font:600 13px Consolas,monospace;letter-spacing:.03em;text-align:right;color:#ebdabc}.bpm small{display:block;color:#9b9a9d;font-size:10px;margin-top:7px}
+.progress-area{display:grid;grid-template-columns:1fr 95px;gap:14px;align-items:center;margin:16px 10px 12px}.progress-area input{width:100%;accent-color:var(--gold);cursor:pointer}.time{font:12px Consolas,monospace;color:#d6d5d5;text-align:right}.status{padding:7px 10px;margin:0;font:11px Consolas,monospace;color:#b8b2b8;min-height:20px}.status strong{color:var(--acid)}
+.access{margin-top:23px;display:grid;grid-template-columns:1fr 1.1fr;gap:35px;align-items:center;padding:25px;border:1px solid #58635a;position:relative;overflow:hidden;background:linear-gradient(105deg,#171018,#0b0f10 47%,#101314)}.access:before{content:'';position:absolute;inset:0 74% 0 0;background-image:var(--gf-cover,none);background-size:cover;background-position:center;opacity:.3;filter:contrast(1.5)}.access:after{content:'';position:absolute;left:0;right:0;bottom:0;height:2px;background:linear-gradient(90deg,var(--acid),var(--mag),var(--acid))}.access h2{position:relative;font-size:clamp(22px,2.3vw,35px);line-height:1.08;letter-spacing:.055em;margin:0 0 11px}.access p{position:relative;color:#ceced1;margin:0}.access-callout{position:relative;min-height:135px;display:flex;flex-direction:column;justify-content:center;padding-left:35px;border-left:3px solid var(--gold)}.access-callout .lock{font-size:23px;color:var(--gold);margin-bottom:7px}.access-action{position:relative;border:1px solid #7b6d57;background:#17191a;padding:20px 22px}.access-action .tag{font:700 11px Consolas,monospace;letter-spacing:.18em;color:var(--gold)}.access-action p{font-size:14px;line-height:1.55;margin:13px 0}.access-action .future{display:block;background:linear-gradient(100deg,#4b4030,#27221b);border:1px solid #8f7652;color:#e8d5ad;text-align:center;font-weight:700;letter-spacing:.12em;font-size:12px;padding:13px;cursor:default}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);margin-top:20px;border:1px solid #49424a;background:#0d0d10}.metric{padding:21px 24px;min-height:95px;border-right:1px solid #5b5157}.metric:last-child{border-right:0}.metric small{font:600 10px Consolas,monospace;letter-spacing:.14em;color:#b6b2af;display:block;margin-bottom:12px}.metric strong{font-size:15px;font-weight:700}.metric small:before{content:'◈';color:var(--gold);font-size:17px;margin-right:9px}
+.footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:9px;margin-top:30px;color:#85838c;font:10px Consolas,monospace;letter-spacing:.13em;padding:22px 0;border-top:1px solid #353039}.footer a{color:#bcb3ad;text-decoration:underline;text-underline-offset:4px}
+@media(max-width:970px){.hero{grid-template-columns:38% 1fr;min-height:440px}.art-area{min-height:300px}.art-ring{width:min(100%,310px)}.hero h1{font-size:clamp(42px,5.7vw,65px)}.artist{letter-spacing:.1em}.player-body{grid-template-columns:150px 1fr}.metrics{grid-template-columns:repeat(2,1fr)}.metric:nth-child(2){border-right:0}.metric:nth-child(-n+2){border-bottom:1px solid #5b5157}}
+@media(max-width:700px){.header{min-height:72px;padding:7px 5%}.header-info span:first-child{display:none}.header-info{font-size:10px}.brand img{width:43px;height:43px}.brand{font-size:22px;gap:8px}.brand small{font-size:7px}.hero{display:flex;flex-direction:column;align-items:stretch;padding:30px 5.2% 65px;gap:20px}.art-area{min-height:unset}.art-ring{width:min(73vw,295px)}.orbit-label{font-size:8px}.hero-copy{padding-top:17px}.hero h1{font-size:clamp(42px,10vw,76px)}.artist{font-size:clamp(22px,7vw,37px)}.actions{flex-direction:column;align-items:stretch}.cta{width:100%}.content{padding:0 4% 25px}.player-body{grid-template-columns:1fr}.player-controls{flex-direction:row;border-right:0;border-bottom:1px solid #3d3a3e;padding:18px;gap:25px}.section-title{padding:17px 18px}.section-title small{display:none}.track-area{padding:4px 8px}.track-row{grid-template-columns:40px 1fr 84px;gap:10px}.track-title{font-size:14px}.access{grid-template-columns:1fr;gap:14px;padding:20px}.metrics{grid-template-columns:repeat(2,1fr)}.metric{padding:14px}.metric strong{font-size:12px}.metric small{font-size:9px}.footer{line-height:1.7}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
+
+/* V6 – waveforms reales y ajustes de la versión con audio integrado */
+.track-row{grid-template-columns:42px minmax(170px,1fr) 98px;align-items:center;min-height:100px}
+.track-row.active{box-shadow:inset 3px 0 var(--gold)}
+.track-wave{height:46px;width:100%;display:block;margin-top:6px;cursor:pointer;max-width:100%;filter:drop-shadow(0 0 3px rgba(253,195,77,.1))}
+.track-wave:hover{filter:drop-shadow(0 0 8px rgba(255,195,68,.48))}
+.track-title{font-weight:750}
+.player-controls .big-play{box-shadow:0 0 0 6px #8b531928,0 0 28px #ffae3663;transition:transform .13s ease}
+.player-controls .big-play:active{transform:scale(.95)}
+.progress-area input[type=range]{accent-color:var(--gold);cursor:pointer}
+.player-status-hint{font-size:10px;color:#999;letter-spacing:.08em}
+@media(max-width:700px){.track-row{grid-template-columns:35px 1fr 79px;gap:8px}.track-wave{height:37px}.track-area{padding:5px}.track-title{font-size:12px}.bpm{font-size:11px}}
+
+/* GEOFRONT V7.1: secure DJ download request form */
+.access-action{min-width:0}.access-action p{font-size:13px;line-height:1.5}
+.promo-form{display:grid;gap:10px;margin-top:14px}.promo-form .field{display:grid;gap:6px}
+.promo-form .field span{font:700 10px Consolas,monospace;letter-spacing:.12em;color:#e0c46c}
+.promo-form input[type=text],.promo-form input[type=email]{width:100%;color:#f9faf7;background:#16191e;border:1px solid #5a545f;border-radius:5px;padding:12px 13px;min-height:43px}
+.promo-form input:focus{outline:2px solid #fbbf4a;outline-offset:1px}
+.promo-form .check-line{display:flex;align-items:flex-start;gap:9px;color:#d4d0ce;font-size:11px;line-height:1.5}
+.promo-form .check-line input{margin-top:3px;flex:none;accent-color:#fac550}
+.promo-form button[type=submit]{width:100%;border:0;border-radius:4px;background:linear-gradient(120deg,#efb845,#ffe097,#eab354);color:#14100a;font-weight:900;letter-spacing:.09em;padding:13px;cursor:pointer}
+.promo-form button[disabled]{filter:grayscale(.5);cursor:wait}
+.promo-form .hny{position:absolute!important;left:-10000px!important;height:1px;width:1px;overflow:hidden}
+.promo-response{font-size:12px;color:#f4dda0;min-height:17px;line-height:1.5}
+.promo-download{display:none;align-items:center;justify-content:center;margin-top:8px;padding:13px;border:1px solid #49de77;background:#13271b;color:#e7ffdb;font-weight:800;letter-spacing:.05em;text-align:center;text-decoration:none;border-radius:4px}
+.promo-download.visible{display:flex}.promo-small{font-size:10px;color:#b9b2b8;line-height:1.5}.access-callout{min-width:0}
+@media(max-width:700px){.promo-form{gap:12px}}
+</style>
+</head>
+<body>
+<div class="scanlines"></div><div class="page">
+<header class="header"><div class="brand"><img alt="Emblema GEOFRONT" data-geofront-logo alt="Emblema GEOFRONT" src=""><div class="brand-name">GEOFRONT<small>PROMOTIONAL CDR PROJECT</small></div></div><div class="header-info"><span>CDR / OPERATION SYSTEM</span><span>PROMO ACCESS // 001</span></div></header>
+<main>
+<section class="hero">
+  <div class="art-area"><div class="art-ring"><img class="cover" data-geofront-cover src="" alt="Portada oficial del EP logic-b0mb.hc de True Anomaly"><span class="orbit-label">ARTWORK / CDDR246</span></div></div>
+  <div class="hero-copy"><div class="overline">CENTRAL DOGMA RECORDS · CDDR246</div><h1>logic-b0mb.hc</h1><p class="artist">TRUE ANOMALY</p><p class="subline">Techno · 2 Tracks · Beatport Exclusive</p><span class="ribbon">OUT NOW / BEATPORT EXCLUSIVE</span><div class="actions"><a class="cta main" href="#player">▶ &nbsp; LISTEN TO THE EP</a><a class="cta secondary" href="https://www.beatport.com/release/logic-b0mbhc/7624302" rel="noopener noreferrer" target="_blank">↗ &nbsp; VIEW ON BEATPORT</a></div></div>
+  <div class="hero-facility" aria-hidden="true"></div>
+</section>
+<div class="content">
+<section id="player" class="promo-panel" aria-label="GEOFRONT audio promo player">
+  <div class="section-title"><div><span>▥</span> &nbsp; PROMO PLAYER</div><small>HTML5 / LIVE AUDIO / 02 TRACKS</small></div>
+  <div class="player-body">
+    <div class="player-controls"><div class="control-cluster"><button type="button" class="round-btn" id="prev" aria-label="Track anterior">⏮</button><button type="button" class="big-play" id="play" aria-label="Reproducir o pausar">▶</button><button type="button" class="round-btn" id="next" aria-label="Siguiente track">⏭</button></div><label class="volume">VOL <input type="range" id="vol" min="0" max="1" step="0.01" value="0.85" aria-label="Volumen"></label></div>
+    <div class="track-area">
+      <div class="track-row active" data-row="0"><button class="track-btn" type="button" data-index="0" aria-label="Reproducir logic-b0mb.hc">▶</button><div><div class="track-title">01 — logic-b0mb.hc</div><div class="track-notes">TRUE ANOMALY / ORIGINAL MIX</div><canvas class="track-wave" data-wave="0" height="46" aria-hidden="true" title="Haz clic para avanzar en el track"></canvas></div><div class="bpm">138 BPM<small>B♭ MINOR</small></div></div>
+      <div class="track-row" data-row="1"><button class="track-btn" type="button" data-index="1" aria-label="Reproducir h1dden-pr0cess.axx">▶</button><div><div class="track-title">02 — h1dden-pr0cess.axx</div><div class="track-notes">TRUE ANOMALY / ORIGINAL MIX</div><canvas class="track-wave" data-wave="1" height="46" aria-hidden="true" title="Haz clic para avanzar en el track"></canvas></div><div class="bpm">143 BPM<small>D MINOR</small></div></div>
+      <div class="progress-area"><input type="range" min="0" max="1000" step="1" value="0" id="seek" aria-label="Posición de reproducción"><span id="clock" class="time">0:00 / --:--</span></div>
+      <p class="status" id="playerStatus" role="status"><strong>STANDBY</strong> / Audio disponible · Selecciona un track o pulsa PLAY</p>
+    </div>
+  </div>
+</section>
+<section class="access" id="dj-access" aria-label="GEOFRONT DJ promo download">
+<div class="access-callout"><div class="lock">⬡</div><h2>REQUEST DJ<br>PROMO ACCESS</h2><p>Private download / CDDR246<br>Access by email · Central Dogma Records</p></div>
+<div class="access-action"><div class="tag">GEOFRONT / WIX PRIVATE DELIVERY</div>
+<p>Listen freely. Enter your email to request the DJ promo ZIP. Mailing list management is handled separately by Central Dogma Records through Mailchimp.</p>
+<form class="promo-form" id="promoForm" novalidate>
+  <label class="field"><span>DJ / ARTIST NAME</span><input type="text" name="name" autocomplete="name" minlength="2" maxlength="100" placeholder="Your DJ / artist name" required></label>
+  <label class="field"><span>EMAIL ADDRESS</span><input type="email" name="email" autocomplete="email" maxlength="254" placeholder="dj@example.com" required></label>
+  <label class="hny" aria-hidden="true">Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+  <label class="check-line"><input type="checkbox" name="consent" required> I agree to use my email to manage this promo download and acknowledge the <a href="https://www.centraldogma.mx/aviso-de-privacidad" target="_blank" rel="noopener" style="text-decoration:underline">privacy notice</a>.</label>
+  <button type="submit" id="requestSubmit">REQUEST DOWNLOAD ↗</button>
+</form>
+<p class="promo-response" id="promoResponse" role="status" aria-live="polite"></p>
+<a class="promo-download" id="promoDownload" target="_blank" rel="noopener">⬇ DOWNLOAD PROMO ZIP</a>
+<p class="promo-small">Private promo ZIP · Temporary download link. Email ownership is not verified. Not a Mailchimp subscription.</p>
+</div></section>
+<section class="metrics" aria-label="Ficha del lanzamiento"><div class="metric"><small>RELEASE DATE</small><strong>01 NOV 2026</strong></div><div class="metric"><small>LABEL</small><strong>Central Dogma Records</strong></div><div class="metric"><small>CATALOG</small><strong>CDDR246</strong></div><div class="metric"><small>GENRE</small><strong>Techno / Raw / Deep / Hypnotic</strong></div></section>
+<div class="footer"><span>GEOFRONT / WIX V8 · OPERATION 001</span><span><a href="https://www.beatport.com/release/logic-b0mbhc/7624302" target="_blank" rel="noopener">BEATPORT</a> · <a href="https://cdrecstore.bandcamp.com/album/logic-b0mb-hc" target="_blank" rel="noopener">BANDCAMP</a> · CENTRAL DOGMA RECORDS</span></div>
+</div>
+</main>
+</div>
+<audio id="audio" preload="metadata"></audio>
+<script>
+(()=>{'use strict';
+const $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)];
+const audio=$('#audio'),play=$('#play'),seek=$('#seek'),clock=$('#clock'),vol=$('#vol'),status=$('#playerStatus');
+const form=$('#promoForm'),result=$('#promoResponse'),submit=$('#requestSubmit');
+let tracks=[],active=0,pendingPosition=null,requestId=0,currentRelease=null,loadVersion=0;
+const safeUrl=v=>{if(typeof v!=='string'||!v.trim())return '';try{const u=new URL(v);return ['https:','http:'].includes(u.protocol)?u.href:''}catch{return ''}};
+const time=t=>!Number.isFinite(t)?'--:--':Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0');
+const seed={
+  slug:'logic-b0mb-hc',
+  title:'logic-b0mb.hc',
+  artist:'True Anomaly',
+  catalog:'CDDR246',
+  label:'Central Dogma Records',
+  genre:'Techno / Raw / Deep / Hypnotic',
+  releaseDate:'01 NOV 2026',
+  coverUrl:'https://static.wixstatic.com/media/6f59fb_65008cda5e364c0b8334d54c2e79fbd0~mv2.jpg',
+  beatportUrl:'https://www.beatport.com/release/logic-b0mbhc/7624302',
+  tracks:[
+    {title:'logic-b0mb.hc',number:1,bpm:138,key:'B♭ MINOR',audioUrl:'https://static.wixstatic.com/mp3/6f59fb_9c144759e7f740688d3c89a9c10253e9.mp3'},
+    {title:'h1dden-pr0cess.axx',number:2,bpm:143,key:'D MINOR',audioUrl:'https://static.wixstatic.com/mp3/6f59fb_d1ba67a221024fc59b85622448ce2b6b.mp3'}
+  ]
+};
+function report(message,playing=false){status.replaceChildren();const strong=document.createElement('strong');strong.textContent=playing?'PLAYBACK':'AUDIO READY';status.append(strong,document.createTextNode(' / '+message));}
+function wave(index){const c=$('[data-wave="'+index+'"]');if(!c||!tracks[index])return;const b=c.getBoundingClientRect();if(b.width<3)return;const ratio=Math.max(1,window.devicePixelRatio||1);c.width=Math.round(b.width*ratio);c.height=Math.round(b.height*ratio);const g=c.getContext('2d'),t=tracks[index],peaks=t.peaks;if(!g||!peaks.length)return;const step=c.width/peaks.length,w=Math.max(1,step*.53),dur=audio.duration||t.duration||0,frac=index===active&&dur?audio.currentTime/dur:0;peaks.forEach((v,i)=>{const h=Math.max(c.height*.12,Math.min(1,Math.abs(v))*c.height*.88);g.fillStyle=index===active&&i/peaks.length<frac?'#ffd47b':index===active?'#94939b':'#65636a';g.fillRect(step*i+(step-w)/2,(c.height-h)/2,w,h)});}
+function waveAll(){tracks.forEach((_,i)=>wave(i));}
+function refresh(){const playing=!audio.paused&&!audio.ended;play.textContent=playing?'Ⅱ':'▶';all('[data-row]').forEach((r,i)=>{r.classList.toggle('active',i===active);r.querySelector('button').textContent=i===active&&playing?'Ⅱ':'▶';});const d=Number.isFinite(audio.duration)?audio.duration:(tracks[active]?.duration||0);seek.value=d?Math.round(audio.currentTime/d*1000):0;clock.textContent=time(audio.currentTime)+' / '+time(d);waveAll();}
+function choose(index,autoplay=false,position=null){if(!tracks.length)return;active=(index+tracks.length)%tracks.length;pendingPosition=position;audio.pause();audio.src=tracks[active].audioUrl;audio.load();report('Seleccionado: '+tracks[active].title);refresh();if(autoplay)audio.play().catch(()=>report('No se pudo iniciar el audio.'));}
+function toggle(){if(!tracks.length)return;if(audio.paused)audio.play().catch(()=>report('No se pudo reproducir audio.'));else audio.pause();}
+function playlist(){const area=$('.track-area'),progress=$('.progress-area');all('.track-row').forEach(e=>e.remove());tracks.forEach((t,i)=>{const row=document.createElement('div');row.className='track-row';row.dataset.row=i;const button=document.createElement('button');button.className='track-btn';button.type='button';button.dataset.index=i;button.textContent='▶';button.addEventListener('click',()=>i===active?toggle():choose(i,true));const mid=document.createElement('div');const title=document.createElement('div');title.className='track-title';title.textContent=String(t.number||i+1).padStart(2,'0')+' — '+t.title;const note=document.createElement('div');note.className='track-notes';note.textContent=(currentRelease.artist||'').toUpperCase()+' / ORIGINAL MIX';const canvas=document.createElement('canvas');canvas.className='track-wave';canvas.dataset.wave=i;canvas.height=46;canvas.setAttribute('aria-label','Avanzar pista '+t.title);canvas.addEventListener('click',e=>{const r=canvas.getBoundingClientRect(),fraction=Math.max(0,Math.min(1,(e.clientX-r.left)/r.width));if(i!==active)choose(i,true,fraction);else if(audio.duration)audio.currentTime=audio.duration*fraction;});mid.append(title,note,canvas);const details=document.createElement('div');details.className='bpm';details.textContent=t.bpm?t.bpm+' BPM':'';const key=document.createElement('small');key.textContent=t.key||'';details.appendChild(key);row.append(button,mid,details);area.insertBefore(row,progress);});requestAnimationFrame(waveAll);}
+function makePeaks(t,i){if(Array.isArray(t.peaks)&&t.peaks.length)return t.peaks.map(Number).filter(Number.isFinite).slice(0,2000);return Array.from({length:128},(_,k)=>.1+Math.abs(Math.sin((k+2)*(1.73+i*.13)))*(.22+.56*Math.abs(Math.sin(k*.097+i))));}
+function render(r){loadVersion++;currentRelease=r;audio.pause();audio.removeAttribute('src');audio.load();active=0;pendingPosition=null;tracks=(r.tracks||[]).filter(t=>safeUrl(t.audioUrl)).map((t,i)=>({...t,audioUrl:safeUrl(t.audioUrl),peaks:makePeaks(t,i)}));
+$('.hero h1').textContent=r.title||'';$('.artist').textContent=(r.artist||'').toUpperCase();$('.overline').textContent=(r.label||'Central Dogma Records').toUpperCase()+' · '+(r.catalog||'');$('.orbit-label').textContent='ARTWORK / '+(r.catalog||'');$('.subline').textContent=(r.genre||'')+' · '+tracks.length+' Tracks';$('.ribbon').textContent=r.ribbon||'OUT NOW / PROMOTIONAL RELEASE';$('.section-title small').textContent='HTML5 / LIVE AUDIO / '+String(tracks.length).padStart(2,'0')+' TRACKS';const cover=safeUrl(r.coverUrl),coverImg=$('[data-geofront-cover]');if(cover){coverImg.src=cover;document.documentElement.style.setProperty('--gf-cover','url("'+cover+'")')}else{coverImg.removeAttribute('src');document.documentElement.style.removeProperty('--gf-cover')}const logo=$('[data-geofront-logo]');logo.src='https://static.wixstatic.com/media/6f59fb_86f99bbc1c744458bc3ccac305a53a28~mv2.png';const external=$('.actions .secondary'),beatport=safeUrl(r.beatportUrl);external.hidden=!beatport;if(beatport)external.href=beatport;const access=$('.access-callout p');access.textContent='Private download / '+(r.catalog||'GEOFRONT')+' · Access by verified email';const metric=all('.metric strong');metric[0].textContent=r.releaseDate||'—';metric[1].textContent=r.label||'Central Dogma Records';metric[2].textContent=r.catalog||'—';metric[3].textContent=r.genre||'—';$('.access-action .tag').textContent='GEOFRONT / PRIVATE DELIVERY';$('.access-action > p').textContent='Listen freely. Enter your email to request the DJ promo ZIP. Verify your email before downloading.';$('.promo-small').textContent='Private promo ZIP · Verified email · Temporary access. No automatic mailing list subscription.';const dl=$('#promoDownload');dl.classList.remove('visible');dl.removeAttribute('href');result.textContent='';submit.disabled=false;submit.textContent='REQUEST PRIVATE ACCESS ↗';playlist();play.disabled=!tracks.length;tracks.length?choose(0):report('Este release no tiene pistas todavía');document.title='GEOFRONT / '+r.title+' — '+r.artist;}
+async function loadSlug(slug){const seq=++requestId;result.textContent='';try{const response=await fetch('/api/releases/'+encodeURIComponent(slug),{cache:'no-store'});if(!response.ok)throw Error('Not found');const data=await response.json();if(seq!==requestId)return;if(!data.ok||!data.release)throw Error('Unavailable');render(data.release);}catch(e){if(seq!==requestId)return;if(slug===seed.slug){render(seed);return;}report('Campaña no disponible: '+slug);}}
+form.addEventListener('submit',async e=>{e.preventDefault();if(!form.reportValidity()||!currentRelease)return;const f=new FormData(form);if(f.get('website'))return;submit.disabled=true;submit.textContent='PROCESSING...';result.textContent='Enviando solicitud...';const slug=currentRelease.slug;try{const response=await fetch('/api/access/request',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({slug,djName:String(f.get('name')||'').trim(),email:String(f.get('email')||'').trim(),consent:f.get('consent')==='on'})});const data=await response.json();result.textContent=data.message||(data.ok?'Revisa tu correo.':'Solicitud no disponible.');if(!response.ok)result.textContent='Solicitud no disponible: '+result.textContent;}catch{result.textContent='La solicitud requiere un servidor de GEOFRONT activo. Este archivo permite probar el diseño y el reproductor.';}finally{submit.disabled=false;submit.textContent='REQUEST PRIVATE ACCESS ↗';}});
+play.addEventListener('click',toggle);$('#prev').addEventListener('click',()=>choose(active-1,true));$('#next').addEventListener('click',()=>choose(active+1,true));vol.addEventListener('input',()=>audio.volume=Number(vol.value));seek.addEventListener('input',()=>{const d=audio.duration||tracks[active]?.duration;if(Number.isFinite(d)&&d>0)audio.currentTime=Number(seek.value)/1000*d;});audio.volume=Number(vol.value);
+audio.addEventListener('loadedmetadata',()=>{if(pendingPosition!=null){audio.currentTime=pendingPosition*audio.duration;pendingPosition=null}refresh()});audio.addEventListener('timeupdate',refresh);audio.addEventListener('pause',refresh);audio.addEventListener('playing',()=>{report('Reproduciendo '+tracks[active]?.title,true);refresh()});audio.addEventListener('ended',()=>{if(active<tracks.length-1)choose(active+1,true);else report('Escucha finalizada')});audio.addEventListener('error',()=>report('No se pudo cargar el archivo de audio'));window.addEventListener('resize',waveAll);
+window.addEventListener('popstate',()=>loadSlug(new URLSearchParams(location.search).get('release')||seed.slug));
+const slug=new URLSearchParams(location.search).get('release')||seed.slug;
+if(location.protocol==='file:'){render(seed);}else{loadSlug(slug);}
+})();
+</script>
+</body></html>
